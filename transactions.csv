@@ -1,0 +1,9 @@
+Amount,Location,Online,TransactionType,Fraud
+100,Local,No,Shopping,No
+5000,International,Yes,Transfer,Yes
+50,Local,No,Food,No
+7000,International,Yes,Transfer,Yes
+200,Local,No,Shopping,No
+6000,International,Yes,Transfer,Yes
+150,Local,No,Food,No
+8000,International,Yes,Transfer,Yes
